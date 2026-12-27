@@ -25,9 +25,9 @@
 
 | Member | Role |
 |---|---|
-| Nick | TBD |
-| Daniel | TBD |
-| Charlie | TBD |
+| Nick (sad.boi0818) | TBD |
+| Daniel (calamardust) | TBD |
+| Charlie (smol_artkid) | TBD |
 | Mi (skelelycupcakes) | TBD |
 
 ## Development Workflow
