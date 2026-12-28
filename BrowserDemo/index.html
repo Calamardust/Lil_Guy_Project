@@ -1,39 +1,103 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Lil Guy - Browser Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lil Guy - Browser Demo V2</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <h1>Lil Guy</h1>
+    <p>Mutation and Movement Demo V2</p>
 
-    <!-- Player information -->
-    <div id="hud">
-        <p>Mutations: <span id="mutations">None</span></p>
+    <div id="container">
+
+        <!-- Game area -->
+        <div id="game">
+
+            <!-- Player -->
+            <div id="player">🐛</div>
+
+            <!-- Platforms -->
+            <div class="platform" id="ground"></div>
+            <div class="platform" id="platform1"></div>
+            <div class="platform" id="platform2"></div>
+            <div class="platform" id="platform3"></div>
+            <div class="platform" id="platform4"></div>
+            <div class="platform" id="platform5"></div>
+
+            <!-- Bugs -->
+            <div class="bug" id="grasshopper">🦗</div>
+            <div class="bug" id="ant">🐜</div>
+            <div class="bug" id="butterfly">🦋</div>
+            <div class="bug" id="spider">🕷️</div>
+            <div class="bug" id="goldenLarva">🐛</div>
+
+            <!-- Respawn egg -->
+            <div id="egg">🥚</div>
+
+            <!-- Finish -->
+            <div id="finish">🏁</div>
+
+        </div>
+
+        <!-- Player information -->
+        <div id="hud">
+
+            <h2>Player Information</h2>
+
+            <p>Mutations: <span id="mutations">0 / 5</span></p>
+            <p>Time: <span id="timer">0</span>s</p>
+            <p>Respawns: <span id="respawns">0</span></p>
+
+            <hr>
+
+            <h2>Basic Controls</h2>
+
+            <p><kbd>A</kbd> Move left</p>
+            <p><kbd>D</kbd> Move right</p>
+            <p><kbd>SPACE</kbd> Hop</p>
+
+            <hr>
+
+            <h2>Mutation Abilities</h2>
+
+            <div class="ability" id="grasshopperAbility">
+                🦗 Long Jump
+                <p id="grasshopperStatus">Locked</p>
+            </div>
+
+            <div class="ability" id="antAbility">
+                🐜 Speed Boost
+                <p id="antStatus">Locked</p>
+            </div>
+
+            <div class="ability" id="wingsAbility">
+                🦋 Double Jump
+                <p id="wingsStatus">Locked</p>
+            </div>
+
+            <div class="ability" id="spiderAbility">
+                🕷️ Wall Climb
+                <p id="spiderStatus">Locked</p>
+            </div>
+
+            <div class="ability" id="eggAbility">
+                🐛 Respawn Egg
+                <p id="eggStatus">Locked</p>
+            </div>
+
+            <hr>
+
+            <p id="message">Find bugs to unlock abilities!</p>
+
+            <button onclick="location.reload()">Restart Demo</button>
+
+        </div>
+
     </div>
-
-    <!-- Game area -->
-    <div id="game">
-
-        <!-- Player -->
-        <div id="player">🐛</div>
-
-        <!-- Platforms -->
-        <div class="platform"></div>
-        <div class="platform"></div>
-
-        <!-- Collectible bug -->
-        <div class="bug">🦗</div>
-
-        <!-- Finish -->
-        <div id="finish">🏁</div>
-
-    </div>
-
-    <!-- Controls -->
-    <p>A / D - Move | Space - Hop</p>
 
     <script src="game.js"></script>
 
