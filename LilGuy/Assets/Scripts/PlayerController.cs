@@ -181,7 +181,7 @@ public class PlayerController : MonoBehaviour
         currentVelocity = WalkUpdate(playerInput, currentVelocity);
 
         playerRB.linearVelocity = currentVelocity;// applies the final velocity to the player rigidbody
-        Debug.Log("Current Velocity: " + currentVelocity);
+        //Debug.Log("Current Velocity: " + currentVelocity);
 
     }
     private Vector2 WalkUpdate(Vector2 playerInput, Vector2 currentVelocity)
@@ -259,7 +259,7 @@ public class PlayerController : MonoBehaviour
         }
 
         isGrounded = areWeGroundedNow;
-        Debug.Log("Is Grounded: " + isGrounded);
+        
 
 
         return isGrounded;
