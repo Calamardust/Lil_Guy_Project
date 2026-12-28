@@ -1,0 +1,67 @@
+/* Page layout */
+body {
+    background-color: #dce8d5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Player information */
+#hud {
+    margin: 10px;
+}
+
+/* Game area */
+#game {
+    position: relative;
+    width: 800px;
+    height: 500px;
+    margin: auto;
+    background-color: lightgreen;
+    border: 3px solid black;
+    overflow: hidden;
+}
+
+/* Player */
+#player {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+    font-size: 30px;
+}
+
+/* Platforms */
+.platform {
+    position: absolute;
+    height: 15px;
+    background-color: saddlebrown;
+}
+
+/* Ground */
+.platform:nth-of-type(2) {
+    width: 800px;
+    bottom: 0;
+    left: 0;
+}
+
+/* Higher platform */
+.platform:nth-of-type(3) {
+    width: 180px;
+    bottom: 100px;
+    left: 200px;
+}
+
+/* Collectible bug */
+.bug {
+    position: absolute;
+    left: 280px;
+    bottom: 115px;
+    font-size: 25px;
+}
+
+/* Finish */
+#finish {
+    position: absolute;
+    right: 30px;
+    bottom: 15px;
+    font-size: 30px;
+}
