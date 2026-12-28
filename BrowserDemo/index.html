@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lil Guy - Browser Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Lil Guy</h1>
+
+    <!-- Player information -->
+    <div id="hud">
+        <p>Mutations: <span id="mutations">None</span></p>
+    </div>
+
+    <!-- Game area -->
+    <div id="game">
+
+        <!-- Player -->
+        <div id="player">🐛</div>
+
+        <!-- Platforms -->
+        <div class="platform"></div>
+        <div class="platform"></div>
+
+        <!-- Collectible bug -->
+        <div class="bug">🦗</div>
+
+        <!-- Finish -->
+        <div id="finish">🏁</div>
+
+    </div>
+
+    <!-- Controls -->
+    <p>A / D - Move | Space - Hop</p>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
