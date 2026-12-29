@@ -37,6 +37,24 @@ public class PlayerController : MonoBehaviour
     private float acceleration;
     private float deceleration;
     private bool isGrounded = false;
+
+
+    // Mutation booleans and variables
+    public bool mutationJump = false;
+    private bool mutationJumpWasTriggered = false;
+
+    public bool speedboost = false;
+    private bool speedboostWasTriggered = false;
+    private float speedboostDuration = 5f;
+    private float speedboosttimer = 0f;
+    public float speedboostMultiplier = 0f;
+
+    private bool isOnRWall = false;
+    private bool isOnLWall = false;
+    private bool wallJumpWasTriggered = false;
+
+
+
     //This is storing the last direction that the character has been facing
     private FacingDirection lastFacingDirection = FacingDirection.right;
     private Vector2 playerInput;
@@ -52,6 +70,7 @@ public class PlayerController : MonoBehaviour
     private void FixedUpdate()
     {
         IsGrounded();
+        IsOnWall();
         MovementUpdate(playerInput);
     }
     // Update is called once per frame
@@ -61,28 +80,50 @@ public class PlayerController : MonoBehaviour
         Keyboard keyboard = Keyboard.current;
         if (keyboard != null)
         {
-            if (keyboard.leftArrowKey.isPressed || keyboard.aKey.isPressed)
+            if (keyboard.leftArrowKey.isPressed || keyboard.aKey.isPressed) // left arrow key or A key is pressed left movement
             {
                 playerInput.x -= 1f;
                
             }
-            if (keyboard.rightArrowKey.isPressed || keyboard.dKey.isPressed)
+            if (keyboard.rightArrowKey.isPressed || keyboard.dKey.isPressed) // right arrow key or D key is pressed rigth movement
             {
                 playerInput.x += 1f;
                 
             }
 
-            if (keyboard.upArrowKey.wasPressedThisFrame || keyboard.wKey.wasPressedThisFrame || keyboard.spaceKey.wasPressedThisFrame)
+            if (keyboard.upArrowKey.wasPressedThisFrame || keyboard.wKey.wasPressedThisFrame || keyboard.spaceKey.wasPressedThisFrame) // up arrow key, W key, or space bar is pressed Jump
             {
                 if (isGrounded || coyoteCoroutine != null)
                 {
                     jumpWasTriggered = true;
-                    if (coyoteCoroutine != null)
+                    if (coyoteCoroutine != null) // Stops the coyote time coroutine if the player jumps, preventing them from jumping again after a jump
                     {
                         StopCoroutine(coyoteCoroutine);
                         coyoteCoroutine = null;
                     }
                     isJumping = true;
+                }
+                if (!isGrounded && (isOnRWall || isOnLWall))
+                {
+                    wallJumpWasTriggered = true;
+                }
+            }
+
+            if (Mouse.current.leftButton.wasPressedThisFrame && mutationJump) //Mutation jump is triggered by left mouse click, but only if the mutation is active
+            {
+                if (isGrounded || coyoteCoroutine != null)
+                {
+                    mutationJumpWasTriggered = true;
+                    Debug.Log("Mutation Jump Triggered");
+                }
+            }
+
+            if (keyboard.leftShiftKey.wasPressedThisFrame && !speedboost) //Speed boost is triggered by left shift key, but only if the mutation is active
+            {
+                if (isGrounded || coyoteCoroutine != null)
+                {
+                    speedboostWasTriggered = true;
+                    Debug.Log("Speed Boost Triggered");
                 }
             }
 
@@ -160,8 +201,6 @@ public class PlayerController : MonoBehaviour
     private void MovementUpdate(Vector2 playerInput)
     {
         Vector2 currentVelocity = playerRB.linearVelocity;
-
-
         currentVelocity.y += gravity * Time.fixedDeltaTime;
 
         if (jumpWasTriggered)
@@ -170,7 +209,39 @@ public class PlayerController : MonoBehaviour
             jumpWasTriggered = false;
         }
 
-  
+
+        if (mutationJumpWasTriggered) // Mutation jump adds a vertical boost and a horizontal boost in the direction the player is facing
+        {
+            currentVelocity.y = initialJumpSpeed * 2;
+            currentVelocity.x += lastFacingDirection == FacingDirection.right ? 30f : -30f; // Adds a horizontal boost in the direction the player is facing
+            mutationJumpWasTriggered = false;
+        }
+
+        if (wallJumpWasTriggered && isOnRWall) // wall jump adds a vertical boost and a horizontal boost in the opposite 
+        {
+            currentVelocity.y += initialJumpSpeed;
+            currentVelocity.x += -10f; 
+            wallJumpWasTriggered = false;
+        }
+        if (wallJumpWasTriggered && isOnLWall) // wall jump adds a vertical boost and a horizontal boost in the opposite direction 
+        {
+            currentVelocity.y += initialJumpSpeed;
+            currentVelocity.x += 10f;
+            wallJumpWasTriggered = false;
+        }
+
+        if (speedboostWasTriggered) // Speed boost doubles the player's horizontal speed for a short duration
+        {
+            speedboosttimer += Time.deltaTime;
+            speedboost = true;
+            if (speedboosttimer >= speedboostDuration)
+            {
+                speedboost = false;
+                speedboosttimer = 0f;
+                speedboostWasTriggered = false;
+            }
+            
+        }
 
             if (coyoteCoroutine != null) // Stops the coyote time coroutine if the player ground pounds, preventing them from jumping after a ground pound
             {
@@ -186,14 +257,19 @@ public class PlayerController : MonoBehaviour
     }
     private Vector2 WalkUpdate(Vector2 playerInput, Vector2 currentVelocity)
     {
-        if (playerInput.x != 0)
+        if (playerInput.x != 0 && !speedboost)
         {
             currentVelocity.x += playerInput.x * acceleration * Time.fixedDeltaTime;
         }
-        else
+        if (playerInput.x != 0 && speedboost)
         {
-            //Player is not pressing keys, so we are decelerating
-            float changeInXVelocity = Mathf.Sign(currentVelocity.x) * deceleration * Time.fixedDeltaTime;
+            maxSpeed = 20f; // Speed boost doubles the max speed
+            currentVelocity.x += playerInput.x * acceleration * Time.fixedDeltaTime * speedboostMultiplier; // Speed boost doubles the acceleration
+        }
+        if (playerInput.x == 0 && isGrounded)
+        {
+                //Player is not pressing keys, so we are decelerating
+                float changeInXVelocity = Mathf.Sign(currentVelocity.x) * deceleration * Time.fixedDeltaTime;
 
             //If the change would make the velocity switch directions, then stop
             if (Mathf.Abs(changeInXVelocity) > Mathf.Abs(currentVelocity.x))
@@ -211,7 +287,7 @@ public class PlayerController : MonoBehaviour
         {
             currentVelocity.x = maxSpeed * Mathf.Sign(currentVelocity.x);
 
-            //Mathf.Clamp(-maxSpeed, maxSpeed, );
+           
         }
 
         return currentVelocity;
@@ -221,7 +297,7 @@ public class PlayerController : MonoBehaviour
         return playerRB.linearVelocity.x != 0;
     }
 
-    public bool IsGrounded()
+    public bool IsGrounded() // Checks if the player is grounded by casting a ray downwards from the center of the player's collider and checking if it hits any colliders in the ground layer mask. It also handles coyote time logic.
     {
         Collider2D playerCollider = playerRB.GetComponent<Collider2D>();
         Vector2 rayOrigin = playerCollider.bounds.center;
@@ -259,10 +335,37 @@ public class PlayerController : MonoBehaviour
         }
 
         isGrounded = areWeGroundedNow;
-        
-
-
         return isGrounded;
+    }
+
+    public bool IsOnWall() //Checks if the player is on a wall by casting a ray to the right from the center of the player's collider and checking if it hits any colliders. It also handles wall jump logic.
+    {
+        Collider2D playerCollider = playerRB.GetComponent<Collider2D>();
+        Vector2 rayOrigin = playerCollider.bounds.center;
+        float rayDistance = playerCollider.bounds.extents.x + groundCheckDistance;
+        RaycastHit2D[] rightwallHits = Physics2D.RaycastAll(rayOrigin, Vector2.right, rayDistance);
+        RaycastHit2D[] leftwallHits = Physics2D.RaycastAll(rayOrigin, Vector2.left, rayDistance);
+        bool areWeOnRWallNow = false;
+        bool areWeOnLWallNow = false;
+        foreach (RaycastHit2D hit in rightwallHits)
+        {
+            if (hit.collider != playerCollider) //prevent the player raycastfrom hitting the players own collider
+            {
+                areWeOnRWallNow = true;
+                break;
+            }
+        }
+        foreach (RaycastHit2D hit in leftwallHits)
+        {
+            if (hit.collider != playerCollider) //prevent the player raycastfrom hitting the players own collider
+            {
+                areWeOnLWallNow = true;
+                break;
+            }
+        }
+        isOnRWall = areWeOnRWallNow;
+        isOnLWall = areWeOnLWallNow;
+        return areWeOnRWallNow || areWeOnLWallNow;
     }
     IEnumerator CoyoteTimeUpdate()
     {
@@ -275,5 +378,6 @@ public class PlayerController : MonoBehaviour
     {
         return lastFacingDirection;
     }
+
 
 }
