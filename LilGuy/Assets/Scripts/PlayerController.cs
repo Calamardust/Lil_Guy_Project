@@ -32,8 +32,12 @@ public class PlayerController : MonoBehaviour
     private float gravity;
     private float initialJumpSpeed;
     private bool jumpWasTriggered = false;
+    private bool doubleJumpWasTriggered = false;
     private bool isJumping = false;
     private Coroutine coyoteCoroutine;
+    public bool doubleJump = false;
+    public float doubleJumpSpeedMultiplier = 1f;
+    private int airJumpsUsed = 0;
     private float acceleration;
     private float deceleration;
     private bool isGrounded = false;
@@ -41,17 +45,25 @@ public class PlayerController : MonoBehaviour
 
     // Mutation booleans and variables
     public bool mutationJump = false;
+    public float mutationJumpCooldown = 3f;
+    private float mutationJumpCooldownTimer = 0f;
     private bool mutationJumpWasTriggered = false;
 
     public bool speedboost = false;
+    public bool speedBoostEnabled = false;
+    public float speedboostCooldown = 3f;
+    private float speedboostCooldownTimer = 0f;
     private bool speedboostWasTriggered = false;
-    private float speedboostDuration = 5f;
+    private float speedboostDuration = 3f;
     private float speedboosttimer = 0f;
     public float speedboostMultiplier = 0f;
 
+    public bool wallJump = false;
     private bool isOnRWall = false;
     private bool isOnLWall = false;
     private bool wallJumpWasTriggered = false;
+
+    private bool wallLatchedWasTriggered = false;
 
 
 
@@ -73,11 +85,41 @@ public class PlayerController : MonoBehaviour
         IsOnWall();
         MovementUpdate(playerInput);
     }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        CollectAbility(other.gameObject);
+    }
+
+    public void CollectAbility(GameObject pickup)
+    {
+        if (pickup.CompareTag("DoubleJump"))
+        {
+            doubleJump = true;
+        }
+        else if (pickup.CompareTag("MutationJump"))
+        {
+            mutationJump = true;
+        }
+        else if (pickup.CompareTag("SpeedBoost"))
+        {
+            speedBoostEnabled = true;
+        }
+        else if (pickup.CompareTag("WallJump"))
+        {
+            wallJump = true;
+        }
+    }
+
     // Update is called once per frame
     void Update()
     {
+        mutationJumpCooldownTimer = Mathf.Max(0f, mutationJumpCooldownTimer - Time.deltaTime);
+        speedboostCooldownTimer = Mathf.Max(0f, speedboostCooldownTimer - Time.deltaTime);
+
         playerInput = Vector2.zero;
         Keyboard keyboard = Keyboard.current;
+
         if (keyboard != null)
         {
             if (keyboard.leftArrowKey.isPressed || keyboard.aKey.isPressed) // left arrow key or A key is pressed left movement
@@ -103,13 +145,18 @@ public class PlayerController : MonoBehaviour
                     }
                     isJumping = true;
                 }
-                if (!isGrounded && (isOnRWall || isOnLWall))
+                else if (doubleJump && airJumpsUsed < 1 && !isOnRWall && !isOnLWall)
+                {
+                    doubleJumpWasTriggered = true;
+                    airJumpsUsed++;
+                }
+                else if (wallJump && !isGrounded && (isOnRWall || isOnLWall))
                 {
                     wallJumpWasTriggered = true;
                 }
             }
 
-            if (Mouse.current.leftButton.wasPressedThisFrame && mutationJump) //Mutation jump is triggered by left mouse click, but only if the mutation is active
+            if (Keyboard.current.qKey.wasPressedThisFrame && mutationJump && mutationJumpCooldownTimer <= 0f) //Mutation jump is available after unlocking and its cooldown
             {
                 if (isGrounded || coyoteCoroutine != null)
                 {
@@ -118,12 +165,20 @@ public class PlayerController : MonoBehaviour
                 }
             }
 
-            if (keyboard.leftShiftKey.wasPressedThisFrame && !speedboost) //Speed boost is triggered by left shift key, but only if the mutation is active
+            if (Keyboard.current.leftShiftKey.wasPressedThisFrame && speedBoostEnabled && !speedboost && speedboostCooldownTimer <= 0f) //Speed boost is available after unlocking and its cooldown
             {
                 if (isGrounded || coyoteCoroutine != null)
                 {
                     speedboostWasTriggered = true;
                     Debug.Log("Speed Boost Triggered");
+                }
+            }
+
+            if (Keyboard.current.eKey.wasPressedThisFrame) 
+            {
+             if (isOnLWall || isOnRWall) 
+                {
+                    wallLatchedWasTriggered = true;
                 }
             }
 
@@ -138,6 +193,8 @@ public class PlayerController : MonoBehaviour
         }
 
         StateUpdate();
+
+        
 
     }
     private void StateUpdate()
@@ -209,11 +266,18 @@ public class PlayerController : MonoBehaviour
             jumpWasTriggered = false;
         }
 
+        if (doubleJumpWasTriggered)
+        {
+            currentVelocity.y = initialJumpSpeed * doubleJumpSpeedMultiplier;
+            doubleJumpWasTriggered = false;
+        }
+
 
         if (mutationJumpWasTriggered) // Mutation jump adds a vertical boost and a horizontal boost in the direction the player is facing
         {
             currentVelocity.y = initialJumpSpeed * 2;
             currentVelocity.x += lastFacingDirection == FacingDirection.right ? 30f : -30f; // Adds a horizontal boost in the direction the player is facing
+            mutationJumpCooldownTimer = Mathf.Max(0f, mutationJumpCooldown);
             mutationJumpWasTriggered = false;
         }
 
@@ -230,9 +294,16 @@ public class PlayerController : MonoBehaviour
             wallJumpWasTriggered = false;
         }
 
+        if (wallLatchedWasTriggered && isOnRWall) // wall latch adds a vertical boost and a horizontal boost in the opposite direction 
+        {
+            currentVelocity.y = 0f;
+            
+        }
+
         if (speedboostWasTriggered) // Speed boost doubles the player's horizontal speed for a short duration
         {
             speedboosttimer += Time.deltaTime;
+            speedboostCooldownTimer = Mathf.Max(0f, speedboostCooldown);
             speedboost = true;
             if (speedboosttimer >= speedboostDuration)
             {
@@ -286,8 +357,6 @@ public class PlayerController : MonoBehaviour
         if (Mathf.Abs(currentVelocity.x) > maxSpeed)
         {
             currentVelocity.x = maxSpeed * Mathf.Sign(currentVelocity.x);
-
-           
         }
 
         return currentVelocity;
@@ -327,6 +396,7 @@ public class PlayerController : MonoBehaviour
         if (!isGrounded && areWeGroundedNow) //prevents the player from jumping after the coyote time has ended
         {
             isJumping = false;
+            airJumpsUsed = 0;
             if (coyoteCoroutine != null)
             {
                 StopCoroutine(coyoteCoroutine);
@@ -363,6 +433,7 @@ public class PlayerController : MonoBehaviour
                 break;
             }
         }
+
         isOnRWall = areWeOnRWallNow;
         isOnLWall = areWeOnLWallNow;
         return areWeOnRWallNow || areWeOnLWallNow;

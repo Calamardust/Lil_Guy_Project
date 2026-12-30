@@ -1,0 +1,45 @@
+﻿using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody2D))]
+public class BasicAI : MonoBehaviour
+{
+    public float maxSpeed = 3f;
+    public float accelerationTime = 0.5f;
+    public float directionChangeInterval = 3f;
+
+    private Rigidbody2D rb;
+    private float direction = 1f;
+    private float directionChangeTimer;
+
+    private void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    private void FixedUpdate()
+    {
+        directionChangeTimer += Time.fixedDeltaTime;
+        if (directionChangeTimer >= directionChangeInterval)
+        {
+            direction *= -1f;
+            directionChangeTimer = 0f;
+        }
+
+        float acceleration = maxSpeed / accelerationTime;
+        Vector2 velocity = rb.linearVelocity;
+        velocity.x = Mathf.MoveTowards(velocity.x, direction * maxSpeed, acceleration * Time.fixedDeltaTime);
+        rb.linearVelocity = velocity;
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        PlayerController player = other.GetComponentInParent<PlayerController>();
+        if (player == null)
+        {
+            return;
+        }
+
+        player.CollectAbility(gameObject);
+        Destroy(gameObject);
+    }
+}
