@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 6b22c876eff89da48be2ae98acd32019
+guid: 03220ff176f66ed4283505954fdb71db
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3280844298500980196
-    second: M3_0
-  - first:
-      213: -7070802357240080307
-    second: M3_1
-  - first:
-      213: -2391480557176098333
-    second: M3_2
+      213: 2852227917655649387
+    second: g6_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -106,57 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: M3_0
+      name: g6_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 25
-        width: 243
-        height: 202
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4ed348fb186e78d20800000000000000
-      internalID: 3280844298500980196
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: M3_1
-      rect:
-        serializedVersion: 2
-        x: 62
-        y: 217
-        width: 19
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d48d5b308b67fdd90800000000000000
-      internalID: -7070802357240080307
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: M3_2
-      rect:
-        serializedVersion: 2
-        x: 192
-        y: 218
+        x: 0
+        y: 0
         width: 16
-        height: 13
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3e1f3469a11cfced0800000000000000
-      internalID: -2391480557176098333
+      spriteID: b6c215aed26259720800000000000000
+      internalID: 2852227917655649387
       vertices: []
       indices: 
       edges: []
@@ -185,9 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      M3_0: 3280844298500980196
-      M3_1: -7070802357240080307
-      M3_2: -2391480557176098333
+      g6_0: 2852227917655649387
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

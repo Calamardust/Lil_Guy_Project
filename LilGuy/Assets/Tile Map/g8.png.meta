@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 625d4e4f4a4605e40a72fa832d0eea67
+guid: a008492481d68f5439a5ea95b5d09367
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5258754791072642913
-    second: Ground Tile-sheet-sheet_0
+      213: -8134747654597567161
+    second: g8_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Ground Tile-sheet-sheet_0
+      name: g8_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 48
-        height: 80
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f984b3d21662507b0800000000000000
-      internalID: -5258754791072642913
+      spriteID: 74d154e9b129b1f80800000000000000
+      internalID: -8134747654597567161
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Ground Tile-sheet-sheet_0: -5258754791072642913
+      g8_0: -8134747654597567161
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

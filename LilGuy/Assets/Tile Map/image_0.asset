@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: Ground Tile-sheet-sheet_0
+  m_Name: image_0
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: -5258754791072642913, guid: 625d4e4f4a4605e40a72fa832d0eea67, type: 3}
+  m_Sprite: {fileID: 1208040086343421634, guid: 4a952d8afb23eaa468bf952a858698cd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
