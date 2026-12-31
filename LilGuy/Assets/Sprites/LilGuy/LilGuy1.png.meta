@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 700256447dbe58846a4f160d7f0120d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3091299245647458225
+    second: LilGuy1_0
+  - first:
+      213: -172589552453475198
+    second: LilGuy1_1
+  - first:
+      213: -8705722943173193646
+    second: LilGuy1_2
+  - first:
+      213: -3730201890378318303
+    second: LilGuy1_3
+  - first:
+      213: -678804786586465573
+    second: LilGuy1_4
+  - first:
+      213: 1852109173853656435
+    second: LilGuy1_5
+  - first:
+      213: 8968074693345360984
+    second: LilGuy1_6
+  - first:
+      213: 2054858973651099968
+    second: LilGuy1_7
+  - first:
+      213: 5319238588706950930
+    second: LilGuy1_8
+  - first:
+      213: -3985835828094599383
+    second: LilGuy1_9
+  - first:
+      213: 4186980386526329403
+    second: LilGuy1_10
+  - first:
+      213: -2113663949706599614
+    second: LilGuy1_11
+  - first:
+      213: 5888390660708573947
+    second: LilGuy1_12
+  - first:
+      213: -1783901424424088231
+    second: LilGuy1_13
+  - first:
+      213: 8623096476195236550
+    second: LilGuy1_14
+  - first:
+      213: 4633734075351306260
+    second: LilGuy1_15
+  - first:
+      213: 3156006102514918871
+    second: LilGuy1_16
+  - first:
+      213: 586920640864819127
+    second: LilGuy1_17
+  - first:
+      213: 2764720833659887914
+    second: LilGuy1_18
+  - first:
+      213: -1178896719111503725
+    second: LilGuy1_19
+  - first:
+      213: 8055067664166746389
+    second: LilGuy1_20
+  - first:
+      213: -7236457259817505068
+    second: LilGuy1_21
+  - first:
+      213: 3646566303603352128
+    second: LilGuy1_22
+  - first:
+      213: 8919413975394193709
+    second: LilGuy1_23
+  - first:
+      213: 85394935558182666
+    second: LilGuy1_24
+  - first:
+      213: 4787249124554118758
+    second: LilGuy1_25
+  - first:
+      213: 5805516526603761514
+    second: LilGuy1_26
+  - first:
+      213: -4266828080732690936
+    second: LilGuy1_27
+  - first:
+      213: -2513902614497412744
+    second: LilGuy1_28
+  - first:
+      213: -2197713997775732857
+    second: LilGuy1_29
+  - first:
+      213: -7781111434469848370
+    second: LilGuy1_30
+  - first:
+      213: -2148187179440409001
+    second: LilGuy1_31
+  - first:
+      213: -1941658285401557489
+    second: LilGuy1_32
+  - first:
+      213: -1562617093723264078
+    second: LilGuy1_33
+  - first:
+      213: 7842240121250796305
+    second: LilGuy1_34
+  - first:
+      213: -5150745571263976637
+    second: LilGuy1_35
+  - first:
+      213: -1448974466236784507
+    second: LilGuy1_36
+  - first:
+      213: -6593112936437124788
+    second: LilGuy1_37
+  - first:
+      213: 1500930098546955606
+    second: LilGuy1_38
+  - first:
+      213: 1111028581105235199
+    second: LilGuy1_39
+  - first:
+      213: -3457199720290917057
+    second: LilGuy1_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LilGuy1_0
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 2663
+        width: 260
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfef37194086ea20800000000000000
+      internalID: 3091299245647458225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_1
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 2655
+        width: 260
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284211a67b6da9df0800000000000000
+      internalID: -172589552453475198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_2
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 2655
+        width: 256
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250913bab1f0f2780800000000000000
+      internalID: -8705722943173193646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_3
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 2664
+        width: 310
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e7287e429ab3cc0800000000000000
+      internalID: -3730201890378318303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_4
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 2672
+        width: 346
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdacdaf94a66496f0800000000000000
+      internalID: -678804786586465573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_5
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2214
+        width: 260
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3751ac01b7304b910800000000000000
+      internalID: 1852109173853656435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_6
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 2205
+        width: 260
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c35003b60057c70800000000000000
+      internalID: 8968074693345360984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_7
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 2209
+        width: 277
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0416ff37953548c10800000000000000
+      internalID: 2054858973651099968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_8
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 2197
+        width: 283
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f8d6b505bb1d940800000000000000
+      internalID: 5319238588706950930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_9
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 2212
+        width: 310
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f7565ae677fa8c0800000000000000
+      internalID: -3985835828094599383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_10
+      rect:
+        serializedVersion: 2
+        x: 2226
+        y: 2207
+        width: 310
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3afd6c5a742b1a30800000000000000
+      internalID: 4186980386526329403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_11
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 2199
+        width: 346
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243603f16d1caa2e0800000000000000
+      internalID: -2113663949706599614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1766
+        width: 260
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2234e9b14c7b150800000000000000
+      internalID: 5888390660708573947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_13
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1762
+        width: 260
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d83e22b1f4e37e0800000000000000
+      internalID: -1783901424424088231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_14
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1760
+        width: 277
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca2a87de846ba770800000000000000
+      internalID: 8623096476195236550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_15
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 1760
+        width: 283
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41010f847945e4040800000000000000
+      internalID: 4633734075351306260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_16
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 1760
+        width: 310
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5ed5934d26ccb20800000000000000
+      internalID: 3156006102514918871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_17
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 1750
+        width: 310
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b797169639252800800000000000000
+      internalID: 586920640864819127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_18
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 1747
+        width: 346
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a216b6933f24e5620800000000000000
+      internalID: 2764720833659887914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_19
+      rect:
+        serializedVersion: 2
+        x: 2852
+        y: 1981
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3904c761ea7b3afe0800000000000000
+      internalID: -1178896719111503725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_20
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1333
+        width: 273
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519f46cec5959cf60800000000000000
+      internalID: 8055067664166746389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_21
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1325
+        width: 273
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dee74c6670f29b90800000000000000
+      internalID: -7236457259817505068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_22
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1323
+        width: 285
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042ef289bb43b9230800000000000000
+      internalID: 3646566303603352128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_23
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 1321
+        width: 283
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d219608e0cf18cb70800000000000000
+      internalID: 8919413975394193709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_24
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 1325
+        width: 321
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07109fcd326f2100800000000000000
+      internalID: 85394935558182666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_25
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 1329
+        width: 319
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666195007b9bf6240800000000000000
+      internalID: 4787249124554118758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_26
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 1318
+        width: 346
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6770e1a586519050800000000000000
+      internalID: 5805516526603761514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_27
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 893
+        width: 273
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806244a977e29c4c0800000000000000
+      internalID: -4266828080732690936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_28
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 890
+        width: 273
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879b4fe24e2dc1dd0800000000000000
+      internalID: -2513902614497412744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_29
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 895
+        width: 285
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f7ca453c62081e0800000000000000
+      internalID: -2197713997775732857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_30
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 890
+        width: 283
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecac1be5060f30490800000000000000
+      internalID: -7781111434469848370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_31
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 889
+        width: 321
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756f762542b1032e0800000000000000
+      internalID: -2148187179440409001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_32
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 890
+        width: 319
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f063277a318dd05e0800000000000000
+      internalID: -1941658285401557489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_33
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 884
+        width: 346
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbeba84808705ae0800000000000000
+      internalID: -1562617093723264078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_34
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 458
+        width: 273
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113587e17db35dc60800000000000000
+      internalID: 7842240121250796305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_35
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 455
+        width: 273
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34be4685130e488b0800000000000000
+      internalID: -5150745571263976637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_36
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 460
+        width: 285
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5806853666534ebe0800000000000000
+      internalID: -1448974466236784507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_37
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 455
+        width: 283
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41f1a357be8084a0800000000000000
+      internalID: -6593112936437124788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_38
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 454
+        width: 321
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655559ce8ff54d410800000000000000
+      internalID: 1500930098546955606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_39
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 455
+        width: 319
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff47518ab9a2b6f00800000000000000
+      internalID: 1111028581105235199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LilGuy1_40
+      rect:
+        serializedVersion: 2
+        x: 2630
+        y: 449
+        width: 346
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35ea72eb2f8500d0800000000000000
+      internalID: -3457199720290917057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LilGuy1_0: 3091299245647458225
+      LilGuy1_1: -172589552453475198
+      LilGuy1_10: 4186980386526329403
+      LilGuy1_11: -2113663949706599614
+      LilGuy1_12: 5888390660708573947
+      LilGuy1_13: -1783901424424088231
+      LilGuy1_14: 8623096476195236550
+      LilGuy1_15: 4633734075351306260
+      LilGuy1_16: 3156006102514918871
+      LilGuy1_17: 586920640864819127
+      LilGuy1_18: 2764720833659887914
+      LilGuy1_19: -1178896719111503725
+      LilGuy1_2: -8705722943173193646
+      LilGuy1_20: 8055067664166746389
+      LilGuy1_21: -7236457259817505068
+      LilGuy1_22: 3646566303603352128
+      LilGuy1_23: 8919413975394193709
+      LilGuy1_24: 85394935558182666
+      LilGuy1_25: 4787249124554118758
+      LilGuy1_26: 5805516526603761514
+      LilGuy1_27: -4266828080732690936
+      LilGuy1_28: -2513902614497412744
+      LilGuy1_29: -2197713997775732857
+      LilGuy1_3: -3730201890378318303
+      LilGuy1_30: -7781111434469848370
+      LilGuy1_31: -2148187179440409001
+      LilGuy1_32: -1941658285401557489
+      LilGuy1_33: -1562617093723264078
+      LilGuy1_34: 7842240121250796305
+      LilGuy1_35: -5150745571263976637
+      LilGuy1_36: -1448974466236784507
+      LilGuy1_37: -6593112936437124788
+      LilGuy1_38: 1500930098546955606
+      LilGuy1_39: 1111028581105235199
+      LilGuy1_4: -678804786586465573
+      LilGuy1_40: -3457199720290917057
+      LilGuy1_5: 1852109173853656435
+      LilGuy1_6: 8968074693345360984
+      LilGuy1_7: 2054858973651099968
+      LilGuy1_8: 5319238588706950930
+      LilGuy1_9: -3985835828094599383
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
