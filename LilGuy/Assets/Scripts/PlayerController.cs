@@ -20,6 +20,8 @@ public class PlayerController : MonoBehaviour
     private VisualState currentVisualState = VisualState.idle;
     public UnityEvent<VisualState> onVisualStateChange;
     public Rigidbody2D playerRB;
+    private Animator animator;
+    private SpriteRenderer spriteRenderer;
     public float accelerationTime;
     public float decelerationTime;
     public float maxSpeed;
@@ -77,6 +79,13 @@ public class PlayerController : MonoBehaviour
         deceleration = maxSpeed / decelerationTime;
         gravity = -2 * apexHeight / (Mathf.Pow(apexTime, 2));
         initialJumpSpeed = 2 * apexHeight / apexTime;
+        animator = GetComponentInChildren<Animator>();
+        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+
+        if (animator != null)
+        {
+            animator.Play(currentVisualState.ToString());
+        }
     }
 
     private void FixedUpdate()
@@ -192,6 +201,11 @@ public class PlayerController : MonoBehaviour
             lastFacingDirection = FacingDirection.right;
         }
 
+        if (spriteRenderer != null && playerInput.x != 0f)
+        {
+            spriteRenderer.flipX = lastFacingDirection == FacingDirection.left;
+        }
+
         StateUpdate();
 
         
@@ -200,60 +214,21 @@ public class PlayerController : MonoBehaviour
     private void StateUpdate()
     {
         bool isWalking = IsWalking();
+        VisualState nextVisualState = !isGrounded
+            ? VisualState.jump
+            : isWalking ? VisualState.walk : VisualState.idle;
 
-        switch (currentVisualState)
+        if (nextVisualState == currentVisualState)
         {
-            case VisualState.idle:
-
-                if (isWalking)
-                {
-                    currentVisualState = VisualState.walk;
-                    onVisualStateChange.Invoke(currentVisualState);
-                }
-
-                if (!isGrounded)
-                {
-                    currentVisualState = VisualState.jump;
-                    onVisualStateChange.Invoke(currentVisualState);
-                }
-
-                break;
-            case VisualState.walk:
-
-                if (!isWalking)
-                {
-                    currentVisualState = VisualState.idle;
-                    onVisualStateChange.Invoke(currentVisualState);
-                }
-
-                if (!isGrounded)
-                {
-                    currentVisualState = VisualState.jump;
-                    onVisualStateChange.Invoke(currentVisualState);
-                }
-
-                break;
-            case VisualState.jump:
-
-                if (isGrounded)
-                {
-                    if (isWalking)
-                    {
-                        currentVisualState = VisualState.walk;
-                        onVisualStateChange.Invoke(currentVisualState);
-                    }
-                    else
-                    {
-                        currentVisualState = VisualState.idle;
-                        onVisualStateChange.Invoke(currentVisualState);
-                    }
-
-                }
-
-                break;
-
+            return;
         }
 
+        currentVisualState = nextVisualState;
+        onVisualStateChange?.Invoke(currentVisualState);
+        if (animator != null)
+        {
+            animator.Play(currentVisualState.ToString(), 0, 0f);
+        }
     }
     private void MovementUpdate(Vector2 playerInput)
     {
@@ -363,7 +338,7 @@ public class PlayerController : MonoBehaviour
     }
     public bool IsWalking()
     {
-        return playerRB.linearVelocity.x != 0;
+        return Mathf.Abs(playerRB.linearVelocity.x) > 0.01f;
     }
 
     public bool IsGrounded() // Checks if the player is grounded by casting a ray downwards from the center of the player's collider and checking if it hits any colliders in the ground layer mask. It also handles coyote time logic.
